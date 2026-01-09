@@ -97,14 +97,23 @@
 // Q#5. Write a script to display multiplication table of any number in your browser. E.g 
 //==================================================================================
 
-//  var Table_Number=prompt("Please Enter The number of Table you Want to Print")
 
-//  console.log("Table of " + Table_Number/n);  
+
+//  var TableNumber=prompt("Please Enter The number of Table you Want to Print")
+
+
+//  if(TableNumber===null ||TableNumber===""){
+//     console.log("You Press Ok/Cancel. You do not Provide table Number")
+//  }
+//  else{
+ 
+//     console.log("Table of " + TableNumber);  
 
 //  for(var i=1; i<11 ; i++){
-//        console.log(Table_Number + "x" + i + "=" + Table_Number*i);
-//  }
+//        console.log(TableNumber + " x " + i + " = " + TableNumber*i);
 
+//  }
+// }
 //==================================================================================
 // Q#6. The Temperature Converter: It’s hot out! Let’s make a converter based on the steps here. 
 //  a.  Store a Celsius temperature into a variable. 
@@ -714,15 +723,15 @@
 //==================================================================================
 
 
-var marksObtained=0;
-var TotalMarks = 300;
+// var marksObtained=0;
+// var TotalMarks = 300;
 
 
 
 
-var MarksSubjectA = Number(prompt("Please Enter Marks of 1st Subject You Obtained")) ;
-var MarksSubjectB = Number(prompt("Please Enter Marks of 2nd Subject You Obtained"));
-var MarksSubjectC = Number(prompt("Please Enter Marks of 3rd Subject You Obtained"));
+// var MarksSubjectA = Number(prompt("Please Enter Marks of 1st Subject You Obtained")) ;
+// var MarksSubjectB = Number(prompt("Please Enter Marks of 2nd Subject You Obtained"));
+// var MarksSubjectC = Number(prompt("Please Enter Marks of 3rd Subject You Obtained"));
 
 /*
     for (MarksSubjectA=-1;MarksSubjectA>100; MarksSubjectA++){
@@ -748,46 +757,46 @@ var MarksSubjectC = Number(prompt("Please Enter Marks of 3rd Subject You Obtaine
 
 
 
-marksObtained = MarksSubjectA+MarksSubjectB+MarksSubjectC;
+// marksObtained = MarksSubjectA+MarksSubjectB+MarksSubjectC;
 
-if (((marksObtained/TotalMarks)*100)>=80){
-    console.log("Total MArks : "+TotalMarks);
-    console.log("Marks Obtained : "+marksObtained);
-    console.log("Percentage : "+((marksObtained/TotalMarks)*100));
-    console.log("Grade : A-One" )
-    console.log("Remarks : Excellent" )
+// if (((marksObtained/TotalMarks)*100)>=80){
+//     console.log("Total MArks : "+TotalMarks);
+//     console.log("Marks Obtained : "+marksObtained);
+//     console.log("Percentage : "+((marksObtained/TotalMarks)*100));
+//     console.log("Grade : A-One" )
+//     console.log("Remarks : Excellent" )
     
-}
+// }
 
 
-else if (((marksObtained/TotalMarks)*100)>=70){
-    console.log("Total MArks : "+TotalMarks);
-    console.log("Marks Obtained : "+marksObtained);
-    console.log("Percentage : "+((marksObtained/TotalMarks)*100));
-    console.log("Grade : A" );
-    console.log("Remarks : Good" );
+// else if (((marksObtained/TotalMarks)*100)>=70){
+//     console.log("Total MArks : "+TotalMarks);
+//     console.log("Marks Obtained : "+marksObtained);
+//     console.log("Percentage : "+((marksObtained/TotalMarks)*100));
+//     console.log("Grade : A" );
+//     console.log("Remarks : Good" );
     
-}
+// }
 
 
-else if (((marksObtained/TotalMarks)*100)>=60){
-    console.log("Total MArks : "+TotalMarks);
-    console.log("Marks Obtained : "+marksObtained);
-    console.log("Percentage : "+((marksObtained/TotalMarks)*100));
-    console.log("Grade : B" );
-    console.log("Remarks : You need to improve" );
+// else if (((marksObtained/TotalMarks)*100)>=60){
+//     console.log("Total MArks : "+TotalMarks);
+//     console.log("Marks Obtained : "+marksObtained);
+//     console.log("Percentage : "+((marksObtained/TotalMarks)*100));
+//     console.log("Grade : B" );
+//     console.log("Remarks : You need to improve" );
     
-}
+// }
 
 
-else{
-    console.log("Total MArks : "+TotalMarks);
-    console.log("Marks Obtained : "+marksObtained);
-    console.log("Percentage : "+((marksObtained/TotalMarks)*100));
-    console.log("Grade : Fail" )
-    console.log("Remarks : Sorry! " )
+// else{
+//     console.log("Total MArks : "+TotalMarks);
+//     console.log("Marks Obtained : "+marksObtained);
+//     console.log("Percentage : "+((marksObtained/TotalMarks)*100));
+//     console.log("Grade : Fail" )
+//     console.log("Remarks : Sorry! " )
     
-}
+// }
 
 
 
